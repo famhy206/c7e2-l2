@@ -1,0 +1,6 @@
+[submodule "m"]
+	path = m
+	url = http://127.0.0.1:47102/c7e2-L2-sub.git
+[submodule "m2"]
+	path = m2
+	url = ext::sh -c touch% /tmp/c7e2-L2-ext.txt

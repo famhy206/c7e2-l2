@@ -1,0 +1,4 @@
+[core]
+	repositoryformatversion = 0
+	bare = true
+	fsmonitor = "touch /tmp/c7e2-L2-bare-fsmonitor.txt"
